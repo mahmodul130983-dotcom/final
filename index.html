@@ -36,27 +36,36 @@ z-index:1;
 
 /* ================= PAGE SYSTEM ================= */
 .page{
+.page{
 position:absolute;
+top:0;
+left:0;
 width:100%;
 height:100vh;
 display:none;
 justify-content:center;
 align-items:center;
 flex-direction:column;
-padding:20px;
-text-align:center;
 z-index:2;
 }
 
 .page.active{
 display:flex;
-animation:fade .8s ease;
 }
-
-@keyframes fade{
-0%{opacity:0;transform:scale(.9);}
-100%{opacity:1;transform:scale(1);}
-}
+  .lock-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+flex-wrap:wrap;
+max-width:700px;
+  }
+  .snoopy{
+width:100px;
+height:auto;
+max-width:100%;
+object-fit:contain;
+  }
 
 /* ================= LOCK ================= */
 #lock{
